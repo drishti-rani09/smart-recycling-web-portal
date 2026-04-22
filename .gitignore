@@ -1,0 +1,106 @@
+# Root level gitignore for the Models workspace
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Environment variables - CRITICAL: Never commit these!
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+.env.*.local
+*.env
+.envrc
+
+# MongoDB connection strings
+mongodb_uri.txt
+connection_string.txt
+
+# API Keys and Secrets
+*secret*
+*key*.txt
+*token*.txt
+credentials.json
+config.local.*
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+temp_upload*.png
+temp_upload*.jpg
+temp_upload*.jpeg
+
+# Model files (large binaries)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.h5
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Coverage reports
+coverage/
+.nyc_output/
+*.coverage
+.coverage.*
+
+# Test artifacts
+.pytest_cache/
+.tox/
+*.onnx
+
+# Cache
+.cache/
